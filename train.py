@@ -12,7 +12,7 @@ X_train, X_test, y_train, y_test = train_test_split(
 )
 
 # 2. Train baseline model (shallow tree)
-model = RandomForestClassifier(n_estimators=20, max_depth=2, random_state=SEED)
+model = RandomForestClassifier(n_estimators=100, max_depth=8, random_state=SEED)
 model.fit(X_train, y_train)
 
 # 3. Evaluate
